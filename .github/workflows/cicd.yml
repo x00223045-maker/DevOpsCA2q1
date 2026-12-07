@@ -1,10 +1,10 @@
-name: devops ca2 CI/CD Pipeline
+ - '**.htmname: devops ca2 CI/CD Pipeline
 
 on:
   push:
     branches: [ main ]
     paths:
-      - '**.htm' # Only triggers if an HTML file is added or modified
+      - '**.htm' 
 
 permissions:
   contents: read
@@ -24,7 +24,7 @@ jobs:
           root: .
 
   cd-deploy:
-    needs: ci-htm
+    needs: ci-html
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
