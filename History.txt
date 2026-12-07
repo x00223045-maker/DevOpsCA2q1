@@ -1,0 +1,515 @@
+    1  ls
+    2  cd trial-file
+    3  ls
+    4  cd x00223045
+    5  cd X00223045
+    6  ls
+    7  mkdir prac
+    8  cd prac
+    9  clear
+   10  cat > q1.txt
+   11  cat q1.txt
+   12  clear
+   13  cd ..
+   14  ls
+   15  cd devops
+   16  ls
+   17  cd ..
+   18  cd devopsWeek1
+   19  ls
+   20  cd ..
+   21  ls
+   22  cd devops
+   23  ls
+   24  cd trail-file
+   25  cd trial-file
+   26  ls
+   27  clear
+   28  ls
+   29  cd ..
+   30  clear
+   31  ls
+   32  cd prac
+   33  clear
+   34  git init
+   35  clear
+   36  ls
+   37  git add q1.txt
+   38  git commit -m "this is my file"
+   39  git push origin main
+   40  git branch
+   41  git branch  main
+   42  git branch
+   43  git push origin main
+   44  git branch -M main
+   45  git push origin main
+   46  git add.
+   47  git add .
+   48  git commit -m "try"
+   49  clear
+   50  git push -u origin main
+   51  git status
+   52  clear
+   53  git remote add origin https://github.com/x00223045-maker/prac.git
+   54  git branch -M main
+   55  git push -u origin main
+   56  git branch -M main
+   57  git push -u origin main
+   58  git remote set-url origin git@github.com:x00223045-maker/prac.git
+   59  ssh -T git@github.com
+   60  git push -u origin main
+   61  clear
+   62  cd ..
+   63  dir
+   64  clear
+   65  mkdir ali
+   66  cd ali
+   67  clear
+   68  git clone git@github.com:x00223045-maker/ali.git
+   69  cat > hello.sh
+   70  cat hello.sh
+   71  git add hello.sh
+   72  git init
+   73  git add hello.sh
+   74  git commit -m "ali and maseeh"
+   75  git push
+   76  clear
+   77  git remote add origin git@github.com:x00223045-maker/ali.git
+   78  git push 
+   79  git status
+   80  git branch
+   81  clear
+   82  git push --set-upstream origin master
+   83  git log --oneline
+   84  nano
+   85  nano hello.sh
+   86  git log --oneline
+   87  git add hello.sh
+   88  git commit -m "This is the second version"
+   89  gt push
+   90  git push
+   91  git log --oneline
+   92  clear
+   93  nano hello.sh
+   94  git add hello.sh
+   95  git commit -m "this is version 3"
+   96  git push
+   97  git log --oneline
+   98  git tag -a ver1 1cbcb71 -m "version 1"
+   99  git tag -a ver1 4c27002 -m "version 2"
+  100  git tag -a ver2 4c27002 -m "version 2"
+  101  git tag -a ver3 b12e42d -m "version 3"
+  102  git tag
+  103  git push origin --tags
+  104  mkdir week2tag
+  105  cd week2tag
+  106  ls
+  107  clear
+  108  git init
+  109  git remote add origin git@github.com:x00223045-maker/ali.git
+  110  git fetch --tags
+  111  ls
+  112  git tag
+  113  git checkout -b tag-test ver1
+  114  cat hello.sh
+  115  echo "echo Hello devops week1 tag test" > hello.sh
+  116  cat hello.sh
+  117  git add .
+  118  git commit -m "tag test"
+  119  git push -u origin tag-test
+  120  ls
+  121  cd devops
+  122  ls
+  123  cd ..
+  124  cd ali
+  125  ls
+  126  mkdir week1
+  127  ls
+  128  cd week1
+  129  clear
+  130  cd ..
+  131  rm week1 week3
+  132  mv week1 week3
+  133  ls
+  134  clear
+  135  cd week3
+  136  git clone git@github.com:x00223045-maker/ali.git
+  137  git branch
+  138  git branch main
+  139  ls
+  140  git branch 
+  141  git checkout main
+  142  ls
+  143  git branch
+  144  git checkout -b CR101
+  145  git branch
+  146  echo "echo This is cr101" > cr101.sh
+  147  git add .
+  148  git commit -m "add cr101"
+  149  git push -u origin CR101
+  150  git checkout main
+  151  git checkout -b CR102
+  152  echo "echo This is cr102" > cr102.sh
+  153  git add .
+  154  git commit -m "add cr102"
+  155  git push -u origin CR102
+  156  ls
+  157  cd ali 
+  158  ls
+  159  cd ali 
+  160  la
+  161  ls
+  162  cd week3
+  163  ls
+  164  cd ..
+  165  cd ~
+  166  git status
+  167  git clone https://github.com/x00223045-maker/ali.git ali-clean
+  168  cd ali-clean
+  169  git branch -a
+  170  git merge origin/CR102 -m "merge CR102"
+  171  git rm week3/ali
+  172  git commit -m "remove nested repo"
+  173  git push origin master
+  174  git push origin --delete CR102
+  175  git config --global credential.helper store
+  176  git push origin master
+  177  git push origin --delete CR102
+  178  git push origin master
+  179  git push origin --delete CR102
+  180  git push origin master
+  181  git push origin --delete CR102
+  182  git config --global user.name "x00223045-maker"
+  183  git config --global user.email "EMAIL-OF-x00223045-maker"
+  184  ls
+  185  cd devops
+  186  ls
+  187  ls trial file
+  188  cd trial file
+  189  cat trial file
+  190  cat trial-file
+  191  ls
+  192  cd trial-file
+  193  ls
+  194  cd ..
+  195  ls
+  196  mkdir week5
+  197  ls
+  198  cd week5
+  199  clear
+  200  mkdir -p ~/lab5/v1
+  201  cd ~/lab5/v1
+  202  git clone https://github.com/x00223045-maker/devopsProj.git
+  203  cd devopsProj
+  204  git checkout -b ONE-V1
+  205  git clone https://github.com/x00223045-maker/devsopsProj.git
+  206  cd devsopsProj
+  207  git checkout -b ONE-V1
+  208  ls
+  209  mkdir -p ~/lab5/v2
+  210  cd ~/lab5/v2
+  211  git clone https://github.com/x00223045-maker/devsopsProj.git
+  212  cd devsopsProj
+  213  git checkout -b ONE-V2
+  214  mkdir -p ~/lab5/v2
+  215  cd ~/lab5/v2
+  216  git clone https://github.com/x00223045-maker/devsopsProj.git
+  217  cd devsopsProj
+  218  git checkout -b ONE-V2
+  219  cd ~/lab5/v1/devsopsProj
+  220  sed -i '1s/.*/echo "ONE(1)"/' count1.sh
+  221  cat count1.sh
+  222  git add .
+  223  git commit -m "ONE(1) fixes #13"
+  224  git push -u origin ONE-V1
+  225  echo "ONE(1)"
+  226  bash count2.sh
+  227  echo "ONE(1)"
+  228  echo 1
+  229  ./count2.sh
+  230  cd ~/lab5/v1/devsopsProj
+  231  git checkout HEAD~1 -- count1.sh
+  232  sed -i 's/^echo 1$/echo "ONE(1)"/' count1.sh
+  233  cat count1.sh
+  234  git add .
+  235  git commit -m "ONE(1) fixes #13"
+  236  git push
+  237  cat lab5/v1
+  238  cd ~/lab5/v2/devsopsProj
+  239  sed -i 's/^echo 1$/echo "1(ONE)"/' count1.sh
+  240  cat count1.sh
+  241  git add .
+  242  git commit -m "1(ONE) fixes #14"
+  243  git push -u origin ONE-V2
+  244  cat count1.sh
+  245  cd ~/lab5/v1/devsopsProj
+  246  cat count1.sh
+  247  git status
+  248  mkdir -p ~/lab5/mergeTest
+  249  cd ~/lab5/mergeTest
+  250  git clone https://github.com/x00223045-maker/devsopsProj.git
+  251  cd devsopsProj
+  252  git merge origin/ONE-V1
+  253  git merge origin/ONE-V2
+  254  cat count1.sh
+  255  git merge origin/ONE-V1
+  256  git merge origin/ONE-V2
+  257  cat count1.sh
+  258  git add count1.sh
+  259  git commit -m "merge ONE-V2, keep ONE-V1"
+  260  git push origin main
+  261  mkdir -p ~/lab5/v1-2
+  262  cd ~/lab5/v1-2
+  263  git clone https://github.com/x00223045-maker/devsopsProj.git
+  264  cd devsopsProj
+  265  git checkout -b TWO-V1
+  266  cat count2.sh
+  267  cd ~/lab5/v1-2/devsopsProj
+  268  sed -i 's/^echo 2$/echo "TWO(2)"/' count2.sh
+  269  cat count2.sh
+  270  git add .
+  271  git commit -m "TWO(2) fixes #15"
+  272  git push -u origin TWO-V1
+  273  x00223045@cloudshell:~/lab5/v1-2/devsopsProj$ 
+  274  cat count2.sh
+  275  cd ~/lab5/v2-2/devsopsProj
+  276  sed -i 's/^echo 2$/echo "2(TWO)"/' count2.sh
+  277  cat count2.sh
+  278  git add .
+  279  git commit -m "2(TWO) fixes #16"
+  280  git push -u origin TWO-V2
+  281  clear
+  282  mkdir -p ~/lab5/v2-2
+  283  cd ~/lab5/v2-2
+  284  git clone https://github.com/x00223045-maker/devsopsProj.git
+  285  cd devsopsProj
+  286  git checkout -b TWO-V2
+  287  sed -i 's/^echo 2$/echo "2(TWO)"/' count2.sh
+  288  cat count2.sh
+  289  git add .
+  290  git commit -m "2(TWO) fixes #16"
+  291  git push -u origin TWO-V2
+  292  #!/bin/bash
+  293  echo "2(TWO)"
+  294  ./count3.sh
+  295  ls
+  296  cd devops
+  297  ls
+  298  mkdir week6
+  299  ls
+  300  cd week6
+  301  ls
+  302  clear
+  303  gh --version
+  304  gh auth login
+  305  gh auth status
+  306  mkdir -p ~/lab6work
+  307  cd ~/lab6work
+  308  cat > q1.sh << 'EOF'
+  309  #!/bin/bash
+  310  gh repo create lab6 --public --add-readme
+  311  gh repo view lab6 --json name,visibility
+  312  EOF
+  313  bash q1.sh
+  314  gh repo clone lab6
+  315  mv q1.sh lab6/
+  316  cd lab6
+  317  cat > q2.sh << 'EOF'
+  318  #!/bin/bash
+  319  gh api -X PUT repos/x00223045-maker/lab6/collaborators/OTHER-ACCOUNT -f permission=push
+  320  EOF
+  321  bash q2.sh
+  322  gh api -X DELETE repos/x00223045-maker/lab6/invitations/340561047
+  323  sed -i 's/OTHER-ACCOUNT/muhseni/' q2.sh
+  324  cat q2.sh
+  325  bash q2.sh
+  326  cat > q3.sh << 'EOF'
+  327  #!/bin/bash
+  328  echo "Pending invites:"
+  329  gh api repos/x00223045-maker/lab6/invitations --jq '.[].invitee.login'
+  330  echo "Collaborators:"
+  331  gh api repos/x00223045-maker/lab6/collaborators --jq '.[].login'
+  332  EOF
+  333  bash q3.sh
+  334  ssh -T git@github.com
+  335  cd ~/lab6work
+  336  git clone git@github.com:x00223045-maker/lab6.git lab6-collab
+  337  cd lab6-collab
+  338  git config user.name "muhseni"
+  339  git config user.email "MUHSENI-EMAIL"
+  340  echo "collab test" > collab.txt
+  341  git add .
+  342  git commit -m "collab push test by muhseni"
+  343  git push
+  344  x00223045@cloudshell:~/lab6work/lab6-collab$ 
+  345  cat ~/.ssh/muhseni_key.pub
+  346  ssh -T git@github.com
+  347  ssh-keygen -lf ~/.ssh/id_ed25519.pub
+  348  gh auth status
+  349  clear
+  350  ls
+  351  cd devops
+  352  ls
+  353  cd trial file
+  354  ls
+  355  cd trial-file
+  356  ls
+  357  ls 
+  358  cd devops
+  359  ls
+  360  cd trial-file
+  361  ls
+  362  cd x00223045
+  363  cd X00223045
+  364  ls
+  365  clear
+  366  ls
+  367  cd devops
+  368  ls
+  369  cd trial-file
+  370  ls
+  371  cd X00223045
+  372  ls
+  373  cd ~/devops
+  374  git clone https://github.com/pearse1104/CA1-MONDAY.git
+  375  cd CA1-MONDAY
+  376  ls
+  377  cat runme.txt
+  378  bash runme.txt
+  379  ls
+  380  cat me.txt
+  381  cd ~/devops/CA1-MONDAY
+  382  mv runme.txt runme.sh
+  383  ls
+  384  clear
+  385  git remote set-url origin git@github.com:x00223045-maker/devopsCA1.git
+  386  git remote -v
+  387  git add -A
+  388  git commit -m "Add CA1 files"
+  389  git push -u origin HEAD:main
+  390  cd ~/devops
+  391  clear
+  392  git clone git@github.com:pearse1104/X00223045.git CA1-Q2
+  393  cd CA1-Q2
+  394  ls
+  395  cp ~/devops/CA1-MONDAY/runme.sh .
+  396  bash runme.sh
+  397  ls
+  398  cat me.txt
+  399  clear
+  400  git add runme.sh me.txt
+  401  git commit -m "Add runme and me files"
+  402  git push origin main
+  403  ls
+  404  mkdir data_base
+  405  cd data_base
+  406  ls
+  407  clear
+  408  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  409  SET auth:session:user99 "token_abc123" 
+  410  ls
+  411  cd data_base
+  412  ls
+  413  clear
+  414  SET auth:session:user99 "token_abc123"
+  415  GET auth:session:user99
+  416  EXPIRE auth:session:user99 30
+  417  TTL auth:session:user99
+  418  clear
+  419  SET auth:session:user99 "token_abc123" 
+  420  clear
+  421  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  422  clear
+  423  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  424  docker exec -it redis-tutorial redis-cli
+  425  EXPIRE auth:session:user99 30 
+  426  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
+  427  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P 'YOUR_PASSWORD' --scope inventory --collection hotel
+  428  ↑
+  429  read -s -p "Couchbase password: " CB_PASS; echo
+  430  docker exec cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  431  curl -s -o /dev/null -w 'Login check: %{http_code}\n' -u Administrator http://localhost:8080/pools/default/buckets/travel-sample
+  432  read -rsp "Choose a new lab password: " CB_PASS; echo
+  433  docker exec cb-lab couchbase-cli reset-admin-password --new-password "$CB_PASS"
+  434  docker exec cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  435  curl -s -o /dev/null -w 'Login check: %{http_code}\n' -u "Administrator:$CB_PASS" http://localhost:8080/pools/default
+  436  docker exec cb-lab cbc create hotel_dublin_02 --mode insert --json -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  437  docker exec cb-lab cbc create hotel_dublin_02 --mode upsert --json -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  438  docker exec cb-lab cbc create promo_dublin_flash --mode insert --json -V '{"discount":"20%","valid_city":"Dublin"}' --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  439  docker exec cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  440  docker exec cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  441  docker exec cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Administrator -P "$CB_PASS" --scope inventory --collection hotel
+  442  docker rm -f cb-lab
+  443  perl race.NoSQL build
+  444  perl race.NoSQL q1 141
+  445  perl race.NoSQL q2
+  446  perl race.NoSQL q3
+  447  perl race.NoSQL q4
+  448  perl race.NoSQL q5
+  449  mongosh "mongodb+srv://cluster0.r4vbfmo.mongodb.net/" --username x00223045_db_user
+  450  load("01_setup.js")
+  451  load("02_seed_data.js")
+  452  load("03_business_queries.js")
+  453  mongosh "mongodb+srv://cluster0.r4vbfmo.mongodb.net/" --username x00223045_db_user --authenticationDatabase admin
+  454  ct in this session use `gcloud config set project [PROJECT_ID]`.
+  455  You can view your projects by running `gcloud projects list`.
+  456  x00223045@cloudshell:~$ mongosh "mongodb+srv://cluster0.r4vbfmo.mongodb.net/" --username x00223045_db_user --authenticationDatabase admin
+  457  mongosh "mongodb+srv://cluster0.r4vbfmo.mongodb.net/" --username x00223045_db_user --authenticationDatabase admin
+  458  perl race.NoSQL q1 141
+  459  perl race.NoSQL q2
+  460  perl race.NoSQL q3
+  461  perl race.NoSQL q4
+  462  perl race.NoSQL q5
+  463  ls
+  464  mkdir CA
+  465  cd CA
+  466  ls
+  467  clera
+  468  clear
+  469  gh auth status
+  470  git config --global X00223045
+  471  git config --global user.name
+  472  git config --global user.email 
+  473  gh repo create devops-practice --public --clone
+  474  cd devops-practice 
+  475  git config --global user.emailm"X00223045" 
+  476  cat > runme.sh <<'EOF'
+  477  #!/usr/bin/env bash
+  478  if [ "$#" -ne 1 ]; then
+  479      echo "Please supply a name"
+  480      exit 1
+  481  fi
+  482  echo "Hello $1"
+  483  EOF
+  484  bash runme.sh Maseeh
+  485  bash runme.sh
+  486  git status
+  487  git log --oneline --decorate -1
+  488  git ls-remote --tags origin 
+  489  git branch -M main
+  490  git add runme.sh
+  491  git commit -m "version 1"
+  492  git push -u origin main
+  493  git tag v1
+  494  git push origin v1
+  495  mkdir ca2
+  496  cd ca2
+  497  git clone https://github.com/pearse1104/DevOpsCA2q1.git
+  498  cd DevOpsCA2q1
+  499  x00223045@cloudshell:~/ca2/DevOpsCA2q1$
+  500  ls
+  501  mkdir -p .github/workflows
+  502  mv cicd.yml .github/workflows/
+  503  cat .github/workflows/cicd.yml
+  504  nano .github/workflows/cicd.yml
+  505  git add .
+  506  git commit -m "Fix workflow"
+  507  git remote remove origin
+  508  git remote add origin https://github.com/x00223045-maker/DevOpsCA2q1.git
+  509  git push -u origin main
+  510  echo "" >> index.html
+  511  git add index.html
+  512  git commit -m "Trigger workflow"
+  513  git push
+  514  whoami > Me.txt
+  515  history > History.txt
