@@ -2,6 +2,8 @@ name: devops ca2 CI/CD Pipeline
 
 on:
   push:
+    branches:
+      - main
     paths:
       - '**.html'
 
@@ -13,6 +15,7 @@ permissions:
 jobs:
   ci-html:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -24,19 +27,21 @@ jobs:
 
   cd-deploy:
     needs: ci-html
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Upload site files
-        uses: actions/upload-pages-artifact@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: .
 
       - name: Deploy to GitHub Pages
         id: deployment
